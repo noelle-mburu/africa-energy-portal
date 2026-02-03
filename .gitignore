@@ -1,0 +1,36 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Downloaded Excel files (large, can re-download)
+downloads/*.xlsx
+downloads/*.xls
+
+# Intermediate CSV files (large)
+parsed_data.csv
+transformed_data.csv
+
+# Logs
+logs/*.log
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MongoDB local files
+*.db

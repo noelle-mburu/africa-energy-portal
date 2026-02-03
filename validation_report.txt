@@ -1,0 +1,50 @@
+AFRICA ENERGY PORTAL - VALIDATION REPORT
+======================================================================
+
+Total Documents: 2214
+Countries: 54
+Sectors: 3
+Metrics: 35
+Completeness: 98.2%
+
+Indicators with missing data:
+  Libya - Energy: Population with access to clean cooking fuels
+    Missing: 23 years
+  Libya - Energy: Population without access to clean cooking fuels
+    Missing: 23 years
+  South Sudan - Energy intensity level of primary energy
+    Missing: 13 years
+  South Sudan - Electricity installed capacity in Fossil fuels
+    Missing: 12 years
+  South Sudan - Electricity installed capacity in Non-renewable energy
+    Missing: 12 years
+  South Sudan - Electricity installed capacity in Nuclear
+    Missing: 12 years
+  South Sudan - Electricity installed capacity in Total renewable energy
+    Missing: 12 years
+  South Sudan - Electricity installed capacity in other Non-renewable energy
+    Missing: 12 years
+  South Sudan - Electricity installed capacity, Total
+    Missing: 12 years
+  South Sudan - GDP
+    Missing: 11 years
+  Mali - Electricity generated from nuclear power
+    Missing: 2 years
+  Algeria - Electricity export
+    Missing: 1 years
+  Algeria - Electricity final consumption
+    Missing: 1 years
+  Algeria - Electricity final consumption per capita
+    Missing: 1 years
+  Algeria - Electricity generated from biofuels and waste
+    Missing: 1 years
+  Algeria - Electricity generated from fossil fuels
+    Missing: 1 years
+  Algeria - Electricity generated from geothermal energy
+    Missing: 1 years
+  Algeria - Electricity generated from hydropower
+    Missing: 1 years
+  Algeria - Electricity generated from nuclear power
+    Missing: 1 years
+  Algeria - Electricity generated from renewable sources
+    Missing: 1 years
